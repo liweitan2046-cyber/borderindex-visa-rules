@@ -1,0 +1,162 @@
+{
+  "name": "borderindex-visa-rules",
+  "title": "Border Index — visa rule matrix",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "visa-rules",
+      "path": "visa-rules.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "nationality_slug",
+            "type": "string",
+            "description": "Passport nationality slug used in page URLs"
+          },
+          {
+            "name": "passport_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport"
+          },
+          {
+            "name": "nationality_en",
+            "type": "string",
+            "description": "Reader-facing nationality label"
+          },
+          {
+            "name": "destination_slug",
+            "type": "string",
+            "description": "Destination slug used in page URLs"
+          },
+          {
+            "name": "destination_en",
+            "type": "string",
+            "description": "Destination name in English"
+          },
+          {
+            "name": "destination_zh",
+            "type": "string",
+            "description": "Destination name in Chinese"
+          },
+          {
+            "name": "verdict",
+            "type": "string",
+            "description": "Machine verdict: visa_free | e_visa | visa_on_arrival | eta | visa_required | evisitor | citizen | not_named"
+          },
+          {
+            "name": "verdict_text",
+            "type": "string",
+            "description": "The verdict in words, including the absence wording for not_named"
+          },
+          {
+            "name": "permission_type_en",
+            "type": "string",
+            "description": "Permission name as the source states it"
+          },
+          {
+            "name": "permission_type_zh",
+            "type": "string",
+            "description": "Permission name in Chinese"
+          },
+          {
+            "name": "stay_days",
+            "type": "integer",
+            "description": "Maximum stay in days as recorded; null when the source states no length"
+          },
+          {
+            "name": "fee",
+            "type": "string",
+            "description": "Fee as stated by the source; empty when not recorded"
+          },
+          {
+            "name": "appointment_required",
+            "type": "boolean",
+            "description": "Whether an appointment is needed; null means the source did not say"
+          },
+          {
+            "name": "materials_upload_required",
+            "type": "boolean",
+            "description": "Whether documents are uploaded during application; null means unstated"
+          },
+          {
+            "name": "authorization_required",
+            "type": "boolean",
+            "description": "false only where a normally required authorisation is waived; null otherwise"
+          },
+          {
+            "name": "policy_window_from",
+            "type": "date",
+            "description": "Start of a time-limited policy window, YYYY-MM-DD"
+          },
+          {
+            "name": "policy_window_to",
+            "type": "date",
+            "description": "End of a time-limited policy window, YYYY-MM-DD"
+          },
+          {
+            "name": "official_source",
+            "type": "string",
+            "description": "URL of the official page the verdict rests on"
+          },
+          {
+            "name": "quote",
+            "type": "string",
+            "description": "Verbatim sentence from that page; empty where the page states a framework instead"
+          },
+          {
+            "name": "quote_verified",
+            "type": "boolean",
+            "description": "Whether the quote was matched against the live page"
+          },
+          {
+            "name": "evidence",
+            "type": "string",
+            "description": "explicit | law_basis | absence | general_rule; empty when not recorded"
+          },
+          {
+            "name": "evidence_text",
+            "type": "string",
+            "description": "What that evidence type means"
+          },
+          {
+            "name": "is_citizen_return",
+            "type": "boolean",
+            "description": "True when the passport is going to its own country; not a travel right"
+          },
+          {
+            "name": "source_tier",
+            "type": "string",
+            "description": "official | secondary (another government's advice)"
+          },
+          {
+            "name": "page_updated",
+            "type": "string",
+            "description": "Date the source page says it was updated"
+          },
+          {
+            "name": "checked_at",
+            "type": "date",
+            "description": "Date this record was last read, YYYY-MM-DD"
+          },
+          {
+            "name": "note_en",
+            "type": "string",
+            "description": "Reviewer note explaining the reading"
+          },
+          {
+            "name": "page_url",
+            "type": "string",
+            "description": "Canonical page for this row on borderindex.com"
+          }
+        ]
+      }
+    }
+  ]
+}

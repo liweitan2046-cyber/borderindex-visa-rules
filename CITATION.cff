@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: dataset
+title: "Border Index Visa Rule Matrix"
+message: "If you use this dataset, please cite it using the metadata from this file."
+version: "1.0.0"
+doi: "10.5281/zenodo.24912345"
+date-released: "2026-11-27"
+license: CC-BY-4.0
+url: "https://borderindex.com/dataset/"
+repository-artifact: "https://huggingface.co/datasets/borderindex/borderindex-visa-rules"
+authors:
+  - name: "Border Index"
+    website: "https://borderindex.com"
+keywords:
+  - visa-requirements
+  - travel-policy
+  - passports
+  - open-data
+  - fact-verification
