@@ -24,14 +24,14 @@ configs:
 
 # Border Index — visa rule matrix
 
-Visa and entry rules for **ten passports across thirty-one destinations**, one row
+Visa and entry rules for **ten passports across thirty-seven destinations**, one row
 per passport × destination pair. Each row carries the verdict, the maximum stay,
 the official page it rests on, the sentence that page states, and the date that
 sentence was last read.
 
-- **Version:** 1.0.0
-- **Rows:** 310
-- **Built:** 2026-12-07
+- **Version:** 1.1.0
+- **Rows:** 370
+- **Built:** 2026-12-12
 - **Source site:** https://borderindex.com
 - **Full rule index (text):** https://borderindex.com/llms-full.txt
 
@@ -59,12 +59,12 @@ three things those lists drop:
 
 | verdict | rows | meaning |
 |---|---|---|
-| `visa_free` | 180 | Visa-free |
-| `visa_required` | 39 | Visa required |
-| `eta` | 36 | Electronic travel authority required |
+| `visa_free` | 204 | Visa-free |
+| `eta` | 50 | Electronic travel authority required |
+| `visa_required` | 49 | Visa required |
+| `visa_on_arrival` | 29 | Visa on arrival |
 | `e_visa` | 24 | eVisa required |
-| `visa_on_arrival` | 20 | Visa on arrival |
-| `citizen` | 5 | Citizen — no visa needed to return |
+| `citizen` | 8 | Citizen — no visa needed to return |
 | `not_named` | 4 | Not named on the official list (absence finding, not visa-free) |
 | `evisitor` | 2 | eVisitor required |
 
@@ -118,13 +118,13 @@ sources — https://borderindex.com/visa-changes/
 
 ## Known limits
 
-- **31 destinations, 10 passports.** This is a matrix of the passports the site
+- **37 destinations, 10 passports.** This is a matrix of the passports the site
   covers (US, UK, CA, AU, IN, CN, DE, FR, JP, KR), not a complete global list.
-- **85 rows carry no verbatim quote.** The official page states the framework, not
+- **99 rows carry no verbatim quote.** The official page states the framework, not
   the nationality — Schengen states are the main case. These rows are still dated
   and sourced, but they are not evidence of a sentence naming that passport; use
   `evidence` to separate them before drawing conclusions about coverage.
-- **7 rows are citizens returning home** (`is_citizen_return: true`). A passport
+- **10 rows are citizens returning home** (`is_citizen_return: true`). A passport
   going to its own country says nothing about how foreign passports are treated
   there. Do not count these as visa-free travel rights.
 - **English and Chinese pages share one rule.** The dataset is the English record;
@@ -150,7 +150,7 @@ sources — https://borderindex.com/visa-changes/
 ## Citation
 
 ```
-Border Index (2026). Border Index Visa Rule Matrix (v1.0.0). Zenodo.
+Border Index (2026). Border Index Visa Rule Matrix (v1.1.0). Zenodo.
 https://doi.org/10.5281/zenodo.24912345
 https://borderindex.com/dataset/
 ```
